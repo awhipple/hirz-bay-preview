@@ -11,9 +11,9 @@ svg{width:21px;height:21px;stroke:currentColor;fill:none;stroke-width:1.6;stroke
 header,nav,.call,.brand,.actions,.primary,.base,.license,.gallery,.gallery button,footer,.label{display:flex;align-items:center}
 header,.base,footer{justify-content:space-between}
 header{height:102px;border-bottom:1px solid #ffffff52}
-.brand{gap:12px;font:bold 24px Georgia,serif;letter-spacing:1px;text-transform:uppercase}
+.brand{gap:12px;font:bold 19px Georgia,serif;letter-spacing:1px;text-transform:uppercase}
 .brand svg{width:61px;height:52px;color:var(--sand);stroke-width:2.4}
-small{display:block;font:600 11px Arial;letter-spacing:5.2px;margin-top:4px}
+small{display:block;font:600 11px Arial;letter-spacing:8px;margin-top:4px}
 nav{gap:3vw}
 nav a,.call,.actions,.primary{font-size:15px;font-weight:600}
 .call,.license{gap:10px}
@@ -66,10 +66,10 @@ figure:last-child{max-width:360px}
 }
 @media(max-width:680px){
 .hero{min-height:91svh}
-.brand{font-size:19px;gap:8px}
+.brand{font-size:clamp(12px,3.65vw,17px);gap:6px;letter-spacing:.3px}
 small{font-size:9px;letter-spacing:4px}
-.brand svg{width:46px}
-.call{font-size:0;margin-right:10px;padding:10px 0 10px 10px}
+.brand svg{width:10vw;max-width:46px}
+.call{font-size:0;margin-right:8px;padding:10px 0;gap:0}
 .scene{object-position:60% center}
 .hero:after{background:linear-gradient(#09181499,#09181433 23%,#091814bc 58%,#091814ed)}
 .intro{padding:150px 0 42px}
