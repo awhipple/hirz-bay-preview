@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' blob:; connect-src 'none'; form-action 'none'">
+<title>Gallery preview · HB Construction Services</title>
+<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="../review.css">
+<link rel="stylesheet" href="gallery.css">
+</head>
+<body>
+<aside class="review"><b>Design preview</b><span>Sample photos from the previous website</span><a href="../#work">Back to homepage →</a></aside>
+<main>
+<div class="heading">
+  <div><div class="label">HB Construction Services</div><h1>Project gallery</h1></div>
+  <div class="tools">
+    <button class="primary" id="choose">Try your photos <span aria-hidden="true">＋</span></button>
+    <input hidden type="file" accept="image/*" multiple>
+    <button id="reset" hidden>Restore samples</button>
+  </div>
+</div>
+<p>Your photos stay in this tab. Refresh to clear them. Select any photo to see the full frame.</p>
+<p role="status"></p>
+<div id="grid"></div>
+<noscript>Enable JavaScript to browse photos.</noscript>
+</main>
+<dialog aria-label="Photo viewer">
+  <div class="bar"><span id="position" aria-live="polite"></span>
+  <button id="close" autofocus aria-label="Close viewer">×</button></div>
+  <img id="full" alt="">
+  <div class="bar">
+    <button id="prev" aria-label="Previous photo">←</button>
+    <span id="caption"></span>
+    <button id="next" aria-label="Next photo">→</button>
+  </div>
+</dialog>
+<script src="gallery.js"></script>
+</body>
+</html>
