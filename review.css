@@ -1,0 +1,5 @@
+.review{background:#10231f;color:#fff;display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:4px 18px;padding:10px 12px;font:13px/1.5 Arial,sans-serif;text-align:center}
+.review b{font-size:11px;letter-spacing:1.6px;text-transform:uppercase}
+.review a{color:#f5cc94;text-decoration:underline;text-underline-offset:3px;font-weight:bold}
+[aria-disabled="true"]{cursor:default;pointer-events:none}
+@media(max-width:620px){.review span{display:block;width:100%;order:3;font-size:12px}}
