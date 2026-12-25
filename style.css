@@ -52,6 +52,9 @@ figure img{width:100%;aspect-ratio:1.22;object-fit:cover;display:block}
 .pair{grid-template-columns:1fr 1fr;gap:7vw}
 #contact,footer{background:var(--pine);color:white}
 #contact p{color:#eee}
+.owners{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));gap:14px}
+.owners .primary{justify-content:center;line-height:1.55;gap:12px;padding:14px}
+.call{min-width:44px;min-height:44px;justify-content:center}
 footer{padding:30px var(--edge);border-top:1px solid #fff4;font-size:13px;gap:15px}
 @media(max-width:900px){
 nav{display:none;position:absolute;z-index:1;top:78px;right:var(--edge);padding:26px;flex-direction:column;background:var(--pine);gap:24px}
